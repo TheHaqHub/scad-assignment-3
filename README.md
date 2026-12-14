@@ -2,6 +2,8 @@
 
 Submission materials for Q1–Q5 are in [`Assignment3_Solution.md`](Assignment3_Solution.md). Runnable FastAPI/Locust spikes are in `q3_spike/` and `q4_spike/`.
 
+Code repository: https://github.com/TheHaqHub/scad-assignment-3
+
 For copyable PowerShell commands, screenshot instructions, AI transcript evidence, and GitHub setup, see [`SUBMISSION_GUIDE.md`](SUBMISSION_GUIDE.md).
 
 ## Run the spikes
